@@ -1,6 +1,5 @@
 package com.adrianavallespi.examen_practic
 
-import TasquesAdapter
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.appcompat.widget.Toolbar
@@ -36,9 +35,9 @@ class TasquesFragment : Fragment() {
         chipGroup = view.findViewById(R.id.chipGroup)
 
         setupRecyclerView()
-        setupChips()
-        setupToolbarBehavior()
 
+        setupToolbarBehavior()
+        setupChips()
         // Carregar totes les tasques inicialment
         actualitzarTasques()
     }
